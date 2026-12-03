@@ -13,7 +13,7 @@ Scripts are in `package.json`: `npm run dev` (Vite dev server on `http://localho
 - Lint (`npm run lint`) currently reports pre-existing errors in the repo (e.g. `react-hooks/purity`, `react-refresh/only-export-components`, unused vars). These are not caused by setup; do not "fix" them as part of environment work.
 
 ### Node version gotcha
-`package.json` sets `engines.node` to `20.x`, but the app installs, lints, builds, and runs cleanly on the VM's Node 22. `npm install` prints a harmless `EBADENGINE` warning — ignore it. `.npmrc` sets `legacy-peer-deps=true`, so a plain `npm install` is correct.
+`package.json` sets `engines.node` to `24.x` (required by current Vercel builds; Node 20.x is rejected). The app still installs, lints, builds, and runs on the VM's Node 22 — `npm install` may print a harmless `EBADENGINE` warning; ignore it. `.npmrc` sets `legacy-peer-deps=true`, so a plain `npm install` is correct.
 
 ### Auth is the main testing blocker
 The board is gated behind Azure AD (`msalInstance.loginRedirect`) and `src/authConfig.js` hardcodes `redirectUri: https://pa-whereabouts.vercel.app/`. A real Microsoft login cannot complete on `localhost:5173` (the redirect URI is not registered for localhost and requires a Pattern tenant account). The login screen itself renders fine.
