@@ -1995,7 +1995,7 @@ const handleCelebrate = (person) => {
           if (!bdayPerson) return null;
           const theme = (() => {
             const BIRTHDAY_THEMES = ['wizard','upsidedown','polaroid','dinosaur','ufo','corporate','omelet'];
-            const idx = ['heidi','bill','chen','vicky','arthur','yinran','mony','ricardo','shannon','nic','jean','anita','jennifer','charlotte','jason','james_l','brenda','grace'].indexOf(bdayPerson.id);
+            const idx = ['heidi','bill','chen','arthur','yinran','mony','ricardo','shannon','nic','jean','anita','jennifer','charlotte','jason','james_l','brenda','grace'].indexOf(bdayPerson.id);
             return BIRTHDAY_THEMES[(idx >= 0 ? idx : 0) % BIRTHDAY_THEMES.length];
           })();
           return (

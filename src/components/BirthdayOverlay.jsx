@@ -503,7 +503,7 @@ const BIRTHDAY_THEMES = [
 ];
 
 const BIRTHDAY_ORDER = [
-  'heidi', 'bill', 'chen', 'vicky', 'arthur', 'yinran', 'mony',
+  'heidi', 'bill', 'chen', 'arthur', 'yinran', 'mony',
   'ricardo', 'shannon', 'nic', 'jean', 'anita', 'jennifer',
   'charlotte', 'jason', 'james_l', 'brenda', 'grace',
 ];
